@@ -1,0 +1,73 @@
+:root {
+  color-scheme: dark;
+  background: #171611;
+  color: #fff3da;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  max-width: 66rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 4rem);
+}
+
+header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #6c5a3d;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(3rem, 10vw, 6rem);
+  color: #ffba68;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+#collection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+
+.record-card {
+  background: #282219;
+  border: 1px solid #6c5a3d;
+}
+
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.p-6 {
+  padding: 1.5rem;
+}
+
+.record-card:target {
+  border-color: #ffba68;
+}
+
+.record-card a {
+  color: inherit;
+  text-decoration-color: #d89047;
+  text-underline-offset: 0.2em;
+}
+
+.artist {
+  margin: 0.5rem 0 1.25rem;
+}
+
+time {
+  color: #dbc5a3;
+  font-size: 0.875rem;
+}

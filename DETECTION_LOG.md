@@ -33,3 +33,28 @@ Things noticed while building this project, in order.
 | Type | Name             | How installed                                          | Where configured      | How used                       | Proof                                       |
 | ---- | ---------------- | ------------------------------------------------------ | --------------------- | ------------------------------ | ------------------------------------------- |
 | Tool | PowerShell 7.6.6 | Microsoft's signed installer (`.pkg`), run by the user | `/usr/local/bin/pwsh` | Ran a test command with `pwsh` | Printed "Hello from PowerShell" and `7.6.6` |
+
+## Vinyl Vault (2026-12-10 UTC)
+
+| Type         | Name                           | How installed      | Where configured                         | How used                               | Proof                                                         |
+| ------------ | ------------------------------ | ------------------ | ---------------------------------------- | -------------------------------------- | ------------------------------------------------------------- |
+| MCP server   | git                            | pip                | `.codex/config.toml`, launched with pipx | Checked installed version              | Success, 2026-12-10 15:00 UTC, 2026.12.5                      |
+| MCP server   | memory                         | npm                | `.codex/config.toml`, launched with npx  | Checked installed version              | Success, 2026-12-10 15:00 UTC, 2.2.3                          |
+| MCP tool     | `mcp__git__git_status`         | Provided by git    | `.codex/config.toml`                     | Requested repo-root call               | Unavailable, 2026-12-10 15:03 UTC, no exact tool in session   |
+| MCP tool     | `mcp__git__git_log`            | Provided by git    | `.codex/config.toml`                     | Requested call with `max_count: 5`     | Unavailable, 2026-12-10 15:03 UTC, no exact tool in session   |
+| MCP tool     | `mcp__memory__create_entities` | Provided by memory | `.codex/config.toml`                     | Requested entity “Vinyl Vault”         | Unavailable, 2026-12-10 15:03 UTC, no exact tool in session   |
+| MCP tool     | `mcp__memory__read_graph`      | Provided by memory | `.codex/config.toml`                     | Requested graph read                   | Unavailable, 2026-12-10 15:03 UTC, no exact tool in session   |
+| Plugin skill | `ping-check:ping-check`        | Plugin unavailable | No project entry                         | Looked for exact skill                 | Unavailable, 2026-12-10 14:57 UTC                             |
+| Plugin skill | `diagnostics:inspect`          | Plugin unavailable | No project entry                         | Looked for read-only inspection        | Unavailable, 2026-12-10 15:03 UTC                             |
+| Plugin skill | `ui-builder:ui-builder`        | Plugin unavailable | No project entry                         | Looked for exact skill before building | Unavailable, 2026-12-10 15:03 UTC                             |
+| Tool         | jq                             | Already installed  | Homebrew binary                          | `jq --version`                         | Success, 2026-12-10 15:03 UTC, 1.8.2                          |
+| Tool         | eza                            | Homebrew           | Homebrew binary                          | `eza --tree src test`                  | Success, 2026-12-10 15:03 UTC, 0.23.5 printed the folder tree |
+| Code plugin  | eslint-plugin-sonarjs          | npm                | `eslint.config.js`                       | Checked code with ESLint               | Success, 2026-12-10 15:03 UTC, 4.2.3                          |
+| Code plugin  | prettier-plugin-tailwindcss    | npm                | `.prettierrc.json`                       | Ran Prettier with the plugin enabled   | Success, 2026-12-10 15:03 UTC, 0.8.1                          |
+| Package      | vite                           | Already installed  | `package.json`                           | Built the page                         | Success, 2026-12-10 15:03 UTC, 8.4.2                          |
+| Package      | uuid                           | npm                | `package.json`                           | Generated five stable record IDs       | Success, 2026-12-10 15:04 UTC, 14.0.3                         |
+| Package      | eslint                         | Already installed  | `eslint.config.js`                       | Ran `npm run lint`                     | Success, 2026-12-10 15:03 UTC, 10.16.0                        |
+| Package      | prettier                       | Already installed  | `.prettierrc.json`                       | Formatted changed project files        | Success, 2026-12-10 15:03 UTC, 3.10.2                         |
+| Package      | date-fns                       | npm                | `package.json`                           | Formatted acquisition dates            | Success, 2026-12-10 15:04 UTC, 4.4.0                          |
+| Package      | lodash-es                      | npm                | `package.json`                           | Made readable links with `kebabCase`   | Success, 2026-12-10 15:04 UTC, 4.18.1                         |
+| Package      | tailwind-merge                 | npm                | `package.json`                           | Merged card spacing and corner classes | Success, 2026-12-10 15:04 UTC, 3.7.3                          |

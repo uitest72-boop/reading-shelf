@@ -1,0 +1,7 @@
+[mcp_servers.git]
+command = "pipx"
+args = ["run", "--spec", "mcp-server-git==2026.12.5", "mcp-server-git"]
+
+[mcp_servers.memory]
+command = "npx"
+args = ["--yes", "@modelcontextprotocol/server-memory@2.2.3"]
