@@ -27,3 +27,9 @@ Things noticed while building this project, in order.
 | Skill      | hello-test | Already available      | `hello-test` plugin        | Ran the skill                 | Greeting given            |
 | Plugin     | hello-test | Already available      | Claude Code synced plugins | Ran its skill                 | Greeting given            |
 | Package    | vite       | Already in the project | `package.json`             | `npm run build`               | Built with no errors      |
+
+## PowerShell (2026-12-10)
+
+| Type | Name             | How installed                                          | Where configured      | How used                       | Proof                                       |
+| ---- | ---------------- | ------------------------------------------------------ | --------------------- | ------------------------------ | ------------------------------------------- |
+| Tool | PowerShell 7.6.6 | Microsoft's signed installer (`.pkg`), run by the user | `/usr/local/bin/pwsh` | Ran a test command with `pwsh` | Printed "Hello from PowerShell" and `7.6.6` |
