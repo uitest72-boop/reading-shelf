@@ -17,3 +17,13 @@ Things noticed while building this project, in order.
 | Type | Name                           | How installed                           | Where configured                | How used                                  | Proof                       |
 | ---- | ------------------------------ | --------------------------------------- | ------------------------------- | ----------------------------------------- | --------------------------- |
 | Tool | Node test runner (`node:test`) | Not installed; comes with Node v24.21.0 | `test` script in `package.json` | Runs `test/shelf.test.js` with `npm test` | 4 tests, 4 passed, 0 failed |
+
+## One of each type (2026-12-10)
+
+| Type       | Name       | How installed          | Where configured           | How used                      | Proof                     |
+| ---------- | ---------- | ---------------------- | -------------------------- | ----------------------------- | ------------------------- |
+| MCP server | filesystem | Already available      | Not in this project        | Called `list_directory`       | Listed the project folder |
+| MCP server | fetch      | Already available      | Not in this project        | Called `fetch` on example.com | Returned "Example Domain" |
+| Skill      | hello-test | Already available      | `hello-test` plugin        | Ran the skill                 | Greeting given            |
+| Plugin     | hello-test | Already available      | Claude Code synced plugins | Ran its skill                 | Greeting given            |
+| Package    | vite       | Already in the project | `package.json`             | `npm run build`               | Built with no errors      |
