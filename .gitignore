@@ -11,6 +11,12 @@ node_modules
 dist
 dist-ssr
 *.local
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+expenses.json
 
 # Editor directories and files
 .vscode/*

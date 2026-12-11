@@ -1,0 +1,5 @@
+rich
+typer
+pytest
+pytest-cov
+pytest-html

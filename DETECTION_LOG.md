@@ -58,3 +58,15 @@ Things noticed while building this project, in order.
 | Package      | date-fns                       | npm                | `package.json`                           | Formatted acquisition dates            | Success, 2026-12-10 15:04 UTC, 4.4.0                          |
 | Package      | lodash-es                      | npm                | `package.json`                           | Made readable links with `kebabCase`   | Success, 2026-12-10 15:04 UTC, 4.18.1                         |
 | Package      | tailwind-merge                 | npm                | `package.json`                           | Merged card spacing and corner classes | Success, 2026-12-10 15:04 UTC, 3.7.3                          |
+## Budget Buddy (2026-12-11 UTC)
+
+| Type       | Name                | How installed                           | Where configured    | How used                                      | Proof                                             |
+| ---------- | ------------------- | --------------------------------------- | ------------------- | --------------------------------------------- | ------------------------------------------------ |
+| MCP server | filesystem          | npm via npx, version 2.3.0              | `.codex/config.toml` | Called `list_directory` on the repo           | Listed repo files and folders                    |
+| MCP server | sequential-thinking | npm via npx, version 2.1.1              | `.codex/config.toml` | Planned JSON expense storage in four steps    | Four thought steps completed                     |
+| Tool       | gh                  | Already installed with Homebrew, 2.101.0 | Homebrew binary     | Ran `gh auth status`                          | GitHub token is invalid; login is needed to push |
+| Tool       | tree                | Already installed with Homebrew, 2.3.2   | Homebrew binary     | Ran `tree -a -L 2 -I 'node_modules|.git'`      | Printed the repo tree                            |
+| Package    | rich                | pip in `.venv`                          | `requirements.txt`  | Printed the expense list as a table           | Sample expense appeared in the table             |
+| Package    | typer               | pip in `.venv`                          | `requirements.txt`  | Defined the `add` and `list` commands         | Both commands ran                                |
+| Plugin     | pytest-cov           | pip in `.venv`                          | `requirements.txt`  | Ran test coverage                             | 2 tests passed; reported 61% coverage            |
+| Plugin     | pytest-html          | pip in `.venv`                          | `requirements.txt`  | Generated the self-contained HTML test report | `pytest-report.html` created                     |

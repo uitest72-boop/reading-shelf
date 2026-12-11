@@ -5,3 +5,11 @@ args = ["run", "--spec", "mcp-server-git==2026.12.5", "mcp-server-git"]
 [mcp_servers.memory]
 command = "npx"
 args = ["--yes", "@modelcontextprotocol/server-memory@2.2.3"]
+
+[mcp_servers.filesystem]
+command = "npx"
+args = ["--yes", "@modelcontextprotocol/server-filesystem@2.3.0", "/Users/admin/reading-shelf"]
+
+[mcp_servers.sequential_thinking]
+command = "npx"
+args = ["--yes", "@modelcontextprotocol/server-sequential-thinking@2.1.1"]

@@ -1,9 +1,8 @@
-# Vinyl Vault
-
-Vinyl Vault shows five sample records and when they were added to the collection.
-
-1. Open a terminal in this folder and run `npm install` to get the page’s packages.
-2. Run `npm run dev` and open the web address it prints.
-3. To add a record, copy a row in `src/records.js` and change the title, artist, and date.
-4. Write dates as year-month-day, like `2025-01-18`.
-5. Click a record title to get a link you can share.
+# Budget Buddy
+Add expenses and see them in a readable table. Expenses are saved in `expenses.json` in the folder where you run the program.
+1. Create a virtual environment: `python3 -m venv .venv`
+2. Install the packages: `.venv/bin/python -m pip install -r requirements.txt`
+3. Add an expense: `.venv/bin/python budget_buddy.py add 12.50 coffee`
+4. See expenses: `.venv/bin/python budget_buddy.py list`
+5. Run tests and make reports: `.venv/bin/python -m pytest --cov=budget_buddy --cov-report=term-missing --html=pytest-report.html --self-contained-html`
+The HTML test report is saved as `pytest-report.html`.
